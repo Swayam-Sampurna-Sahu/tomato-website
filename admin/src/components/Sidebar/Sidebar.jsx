@@ -12,14 +12,7 @@ const Sidebar =()=>{
                     <img src={assets.add_icon} alt="" />
                     <p>Add Items</p>
                 </NavLink>
-                <NavLink  className="sidebar-option">
-                    <img src={assets.order_icon} alt="" />
-                    <p>List Items</p>
-                </NavLink>
-                <NavLink  className="sidebar-option">
-                    <img src={assets.order_icon} alt="" />
-                    <p>Orders</p>
-                </NavLink>
+                
             </div>
         </div>
     )
