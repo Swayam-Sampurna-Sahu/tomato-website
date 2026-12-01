@@ -2,6 +2,7 @@ import {useState} from "react";
 import './Add.css'
 import axios from "axios"
 import { assets } from "../../assets/assets";
+import {toast} from "react-toastify"
 
 const Add=({url})=>{
 
@@ -35,9 +36,13 @@ const Add=({url})=>{
                 name:"",
                 description:"",
                 price:"",
-                category:""
+                category:"Salad"
             })
             setImage(false)
+            toast.success(response.data.message)
+        }
+        else{
+            toast.error(response.data.message)
         }
 
     }
